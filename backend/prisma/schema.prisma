@@ -1,0 +1,278 @@
+// C. Omar Tarek platform — data model
+// Auth accounts live in Supabase's managed `auth.users` table (not modeled here).
+// `profiles.id` always equals the corresponding `auth.users.id`.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  // Transaction-mode pooler (port 6543, pgbouncer) for normal app queries.
+  url       = env("DATABASE_URL")
+  // Session-mode pooler (port 5432) for Prisma Migrate — pgbouncer transaction
+  // mode doesn't support the prepared statements migrations need.
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  admin
+  client
+}
+
+enum VideoProvider {
+  cloudflare_stream
+  mux
+}
+
+enum VideoStatus {
+  processing
+  ready
+  errored
+}
+
+enum VideoVisibility {
+  tier
+  client
+}
+
+model Tier {
+  id           String   @id @default(uuid())
+  key          String   @unique
+  name         String
+  description  String?
+  price        Decimal? @db.Decimal(10, 2)
+  featureFlags Json     @map("feature_flags")
+  sortOrder    Int      @default(0) @map("sort_order")
+  isActive     Boolean  @default(true) @map("is_active")
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  profiles             Profile[]
+  videoTierAssignments VideoTierAssignment[]
+
+  @@map("tiers")
+}
+
+model Profile {
+  id        String   @id @default(uuid())
+  role      Role      @default(client)
+  tierId    String?  @map("tier_id")
+  tier      Tier?     @relation(fields: [tierId], references: [id])
+  name      String?
+  phone     String?
+  avatarUrl String?  @map("avatar_url")
+  isActive  Boolean  @default(true) @map("is_active")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  uploadedVideos        Video[]                @relation("VideoUploadedBy")
+  clientVideoAssignments VideoClientAssignment[]
+  createdFoodItems      FoodItem[]
+  clientNutritionPlans  NutritionPlan[]         @relation("NutritionPlanClient")
+  createdNutritionPlans NutritionPlan[]         @relation("NutritionPlanCreatedBy")
+  swappedPlanItems      NutritionPlanItem[]     @relation("PlanItemSwappedBy")
+  clientPrograms        Program[]               @relation("ProgramClient")
+  createdPrograms       Program[]               @relation("ProgramCreatedBy")
+  workoutLogs           WorkoutLog[]            @relation("WorkoutLogClient")
+  progressLogs          ProgressLog[]           @relation("ProgressLogClient")
+
+  @@map("profiles")
+}
+
+model Video {
+  id                String          @id @default(uuid())
+  title             String
+  description       String?
+  provider          VideoProvider   @default(cloudflare_stream)
+  providerAssetId   String?         @map("provider_asset_id")
+  thumbnailUrl      String?         @map("thumbnail_url")
+  durationSeconds   Int?            @map("duration_seconds")
+  status            VideoStatus     @default(processing)
+  visibility        VideoVisibility @default(tier)
+  category          String?
+  tags              String[]        @default([])
+  uploadedById      String?         @map("uploaded_by")
+  uploadedBy        Profile?        @relation("VideoUploadedBy", fields: [uploadedById], references: [id])
+  createdAt         DateTime        @default(now()) @map("created_at")
+  updatedAt         DateTime        @updatedAt @map("updated_at")
+
+  tierAssignments   VideoTierAssignment[]
+  clientAssignments VideoClientAssignment[]
+  programExercises  ProgramExercise[]
+
+  @@map("videos")
+}
+
+model VideoTierAssignment {
+  videoId String @map("video_id")
+  tierId  String @map("tier_id")
+  video   Video  @relation(fields: [videoId], references: [id], onDelete: Cascade)
+  tier    Tier   @relation(fields: [tierId], references: [id], onDelete: Cascade)
+
+  @@id([videoId, tierId])
+  @@map("video_tier_assignments")
+}
+
+model VideoClientAssignment {
+  videoId  String  @map("video_id")
+  clientId String  @map("client_id")
+  video    Video   @relation(fields: [videoId], references: [id], onDelete: Cascade)
+  client   Profile @relation(fields: [clientId], references: [id], onDelete: Cascade)
+
+  @@id([videoId, clientId])
+  @@map("video_client_assignments")
+}
+
+model FoodItem {
+  id               String   @id @default(uuid())
+  name             String
+  servingSizeGrams Float    @map("serving_size_grams")
+  calories         Float
+  proteinG         Float    @map("protein_g")
+  carbsG           Float    @map("carbs_g")
+  fatG             Float    @map("fat_g")
+  category         String?
+  isActive         Boolean  @default(true) @map("is_active")
+  createdById      String?  @map("created_by")
+  createdBy        Profile? @relation(fields: [createdById], references: [id])
+  createdAt        DateTime @default(now()) @map("created_at")
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  // Foods this item may be swapped INTO (trainer-approved alternatives)
+  alternativesFrom FoodAlternative[] @relation("FoodAlternativeSource")
+  // Plans where this food is offered as an alternative TO some other food
+  alternativesTo   FoodAlternative[] @relation("FoodAlternativeTarget")
+
+  planItemsCurrent  NutritionPlanItem[] @relation("PlanItemFood")
+  planItemsOriginal NutritionPlanItem[] @relation("PlanItemOriginalFood")
+
+  @@map("food_items")
+}
+
+model FoodAlternative {
+  foodItemId            String   @map("food_item_id")
+  alternativeFoodItemId String   @map("alternative_food_item_id")
+  foodItem              FoodItem @relation("FoodAlternativeSource", fields: [foodItemId], references: [id], onDelete: Cascade)
+  alternativeFoodItem   FoodItem @relation("FoodAlternativeTarget", fields: [alternativeFoodItemId], references: [id], onDelete: Cascade)
+
+  @@id([foodItemId, alternativeFoodItemId])
+  @@map("food_alternatives")
+}
+
+model NutritionPlan {
+  id          String   @id @default(uuid())
+  clientId    String   @map("client_id")
+  client      Profile  @relation("NutritionPlanClient", fields: [clientId], references: [id], onDelete: Cascade)
+  title       String
+  isActive    Boolean  @default(true) @map("is_active")
+  createdById String?  @map("created_by")
+  createdBy   Profile? @relation("NutritionPlanCreatedBy", fields: [createdById], references: [id])
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  meals NutritionPlanMeal[]
+
+  @@index([clientId, isActive])
+  @@map("nutrition_plans")
+}
+
+model NutritionPlanMeal {
+  id     String        @id @default(uuid())
+  planId String        @map("plan_id")
+  plan   NutritionPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+  name   String
+  order  Int           @default(0)
+
+  items NutritionPlanItem[]
+
+  @@map("nutrition_plan_meals")
+}
+
+model NutritionPlanItem {
+  id                 String    @id @default(uuid())
+  mealId             String    @map("meal_id")
+  meal               NutritionPlanMeal @relation(fields: [mealId], references: [id], onDelete: Cascade)
+  foodItemId         String    @map("food_item_id")
+  foodItem           FoodItem  @relation("PlanItemFood", fields: [foodItemId], references: [id])
+  originalFoodItemId String    @map("original_food_item_id")
+  originalFoodItem   FoodItem  @relation("PlanItemOriginalFood", fields: [originalFoodItemId], references: [id])
+  grams              Float
+  swappedAt          DateTime? @map("swapped_at")
+  swappedById        String?   @map("swapped_by")
+  swappedBy          Profile?  @relation("PlanItemSwappedBy", fields: [swappedById], references: [id])
+
+  @@map("nutrition_plan_items")
+}
+
+// --- Phase 2: workout programs (modeled now so the schema doesn't need rework later) ---
+
+model Program {
+  id          String   @id @default(uuid())
+  clientId    String   @map("client_id")
+  client      Profile  @relation("ProgramClient", fields: [clientId], references: [id], onDelete: Cascade)
+  title       String
+  isActive    Boolean  @default(true) @map("is_active")
+  createdById String?  @map("created_by")
+  createdBy   Profile? @relation("ProgramCreatedBy", fields: [createdById], references: [id])
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  exercises ProgramExercise[]
+  logs      WorkoutLog[]
+
+  @@index([clientId, isActive])
+  @@map("programs")
+}
+
+model ProgramExercise {
+  id             String   @id @default(uuid())
+  programId      String   @map("program_id")
+  program        Program  @relation(fields: [programId], references: [id], onDelete: Cascade)
+  weekNumber     Int      @map("week_number")
+  dayLabel       String   @map("day_label")
+  name           String
+  videoId        String?  @map("video_id")
+  video          Video?   @relation(fields: [videoId], references: [id])
+  sets           Int
+  reps           String
+  targetWeightKg Float?   @map("target_weight_kg")
+  order          Int      @default(0)
+
+  @@map("program_exercises")
+}
+
+model WorkoutLog {
+  id            String   @id @default(uuid())
+  clientId      String   @map("client_id")
+  client        Profile  @relation("WorkoutLogClient", fields: [clientId], references: [id], onDelete: Cascade)
+  programId     String   @map("program_id")
+  program       Program  @relation(fields: [programId], references: [id], onDelete: Cascade)
+  weekNumber    Int      @map("week_number")
+  dayLabel      String   @map("day_label")
+  completedData Json     @map("completed_data")
+  completedAt   DateTime @default(now()) @map("completed_at")
+
+  @@map("workout_logs")
+}
+
+// Progress tracking (weight/measurements/photos) — not tier-gated, every
+// client benefits regardless of tier. `measurements` shape is documented in
+// client.progress.controller.js, not DB-enforced: { waistCm?, chestCm?,
+// armsCm?, thighsCm?, hipsCm? }. `photoUrl` stores a bucket-relative PATH
+// (not a public URL) since the `progress-photos` Storage bucket is private,
+// unlike the public `avatars` bucket — see rls-policies.sql.
+model ProgressLog {
+  id           String   @id @default(uuid())
+  clientId     String   @map("client_id")
+  client       Profile  @relation("ProgressLogClient", fields: [clientId], references: [id], onDelete: Cascade)
+  loggedAt     DateTime @default(now()) @map("logged_at")
+  weightKg     Float?   @map("weight_kg")
+  measurements Json?
+  photoUrl     String?  @map("photo_url")
+  note         String?
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  @@index([clientId, loggedAt])
+  @@map("progress_logs")
+}

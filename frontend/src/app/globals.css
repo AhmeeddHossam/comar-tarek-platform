@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* C. Omar Tarek brand tokens — single source of truth for color/type across
+   the marketing site, client dashboard, and admin dashboard. */
+@theme {
+  --color-primary: #111111;
+  --color-secondary: #ffffff;
+  --color-accent-gold: #d4af37;
+  --color-accent-red: #e63946;
+  --font-heading: var(--font-poppins), sans-serif;
+  --font-body: var(--font-poppins), sans-serif;
+  --animate-glow-sweep: glow-sweep 2.2s ease-in-out infinite;
+}
+
+/* Arabic (dir="rtl", set on <html> by the [locale] layout) swaps the brand
+   font to Cairo — Poppins doesn't render Arabic script. Both font variables
+   are always loaded (see [locale]/layout.tsx); only this rule decides which
+   one --font-heading/--font-body actually resolve to. */
+[dir="rtl"] {
+  --font-heading: var(--font-cairo), sans-serif;
+  --font-body: var(--font-cairo), sans-serif;
+}
+
+/* Left-to-right glow sweep used under centered section headings
+   (components/ui/SectionHeading.tsx) */
+@keyframes glow-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+body {
+  background: var(--color-primary);
+  color: var(--color-secondary);
+  font-family: var(--font-body);
+}
+
+/* Scroll-triggered reveal animation (see components/ui/Reveal.tsx) */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+
+[data-reveal="visible"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .animate-glow-sweep {
+    animation: none;
+  }
+}

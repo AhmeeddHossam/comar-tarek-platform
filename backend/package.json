@@ -1,0 +1,36 @@
+{
+  "name": "omar-tarek-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "C. Omar Tarek coaching platform API (Express + Prisma + Supabase)",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:deploy": "prisma migrate deploy",
+    "seed": "node scripts/seedTiers.js && node scripts/seedAdmin.js",
+    "test": "jest --runInBand",
+    "test:setup": "node scripts/teardownTestUsers.js && node scripts/seedTestUsers.js",
+    "test:teardown": "node scripts/teardownTestUsers.js",
+    "test:all": "npm run test:setup && npm run test; npm run test:teardown"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.20.0",
+    "@supabase/supabase-js": "^2.45.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "helmet": "^7.1.0",
+    "jose": "^5.9.6",
+    "morgan": "^1.10.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2",
+    "prisma": "^5.20.0",
+    "supertest": "^7.2.2"
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\.claude\\launch.json": {
+    "mtime": 1783342716.8456774,
+    "ast_hash": "4e2d5226f28dfabe6a103e99dbc11e83",
+    "semantic_hash": "4e2d5226f28dfabe6a103e99dbc11e83"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\package.json": {
+    "mtime": 1783339872.2417767,
+    "ast_hash": "5f0df8a4326b6550198ccad654324f8a",
+    "semantic_hash": "5f0df8a4326b6550198ccad654324f8a"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\prisma\\rls-policies.sql": {
+    "mtime": 1783341357.786084,
+    "ast_hash": "8e9207372a84012f95cbad255277672f",
+    "semantic_hash": "8e9207372a84012f95cbad255277672f"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\prisma\\migrations\\20260706122640_init\\migration.sql": {
+    "mtime": 1783340800.9954743,
+    "ast_hash": "1ba6fda6b81901be0f0ec8e2fae15553",
+    "semantic_hash": "1ba6fda6b81901be0f0ec8e2fae15553"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\prisma\\migrations\\20260706123936_add_tier_price\\migration.sql": {
+    "mtime": 1783341576.7340777,
+    "ast_hash": "526318aa8529d731d21aeead3cc24191",
+    "semantic_hash": "526318aa8529d731d21aeead3cc24191"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\scripts\\seedAdmin.js": {
+    "mtime": 1783338235.5782864,
+    "ast_hash": "4464f62d2b799a08c37d65185ec00696",
+    "semantic_hash": "4464f62d2b799a08c37d65185ec00696"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\scripts\\seedTestClient.js": {
+    "mtime": 1783349678.071959,
+    "ast_hash": "31936bc9fb2a4f5cd84606f92284549e",
+    "semantic_hash": "31936bc9fb2a4f5cd84606f92284549e"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\scripts\\seedTestVideos.js": {
+    "mtime": 1783349778.497327,
+    "ast_hash": "0d0a677ab4a50737e1e2d7ace5b1bdd0",
+    "semantic_hash": "0d0a677ab4a50737e1e2d7ace5b1bdd0"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\scripts\\seedTiers.js": {
+    "mtime": 1783338222.53462,
+    "ast_hash": "1ba7e687a18e25e5f5365e603e4c6e1e",
+    "semantic_hash": "1ba7e687a18e25e5f5365e603e4c6e1e"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\app.js": {
+    "mtime": 1783338205.113227,
+    "ast_hash": "09a97c0f082e7880433406a4fa306148",
+    "semantic_hash": "09a97c0f082e7880433406a4fa306148"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\server.js": {
+    "mtime": 1783338210.5625334,
+    "ast_hash": "df79800fb805d9014f9b9ec36c8b7118",
+    "semantic_hash": "df79800fb805d9014f9b9ec36c8b7118"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\config\\db.js": {
+    "mtime": 1783337975.3012865,
+    "ast_hash": "7573475af39ad1956d6a1420cda80d89",
+    "semantic_hash": "7573475af39ad1956d6a1420cda80d89"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\config\\env.js": {
+    "mtime": 1783340766.5205927,
+    "ast_hash": "7321e11e533b156533ead256da792185",
+    "semantic_hash": "7321e11e533b156533ead256da792185"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\config\\streamProvider.js": {
+    "mtime": 1783342049.1246288,
+    "ast_hash": "e846046063725619c5b45b700b77a9b9",
+    "semantic_hash": "e846046063725619c5b45b700b77a9b9"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\config\\supabaseAdmin.js": {
+    "mtime": 1783337981.5035646,
+    "ast_hash": "1059f4cb420a8dfab5367f117bf342b7",
+    "semantic_hash": "1059f4cb420a8dfab5367f117bf342b7"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\controllers\\admin.foods.controller.js": {
+    "mtime": 1783338130.4265547,
+    "ast_hash": "c8cdc362be99551b78d4b402a0a0117a",
+    "semantic_hash": "c8cdc362be99551b78d4b402a0a0117a"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\controllers\\admin.nutritionPlans.controller.js": {
+    "mtime": 1783348345.6882658,
+    "ast_hash": "a9c03bd8d36dbd69a5c059067fd22952",
+    "semantic_hash": "a9c03bd8d36dbd69a5c059067fd22952"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\controllers\\admin.tiers.controller.js": {
+    "mtime": 1783341553.0338652,
+    "ast_hash": "8fbb4b11eead90ad072f2ae3e958e364",
+    "semantic_hash": "8fbb4b11eead90ad072f2ae3e958e364"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\controllers\\admin.users.controller.js": {
+    "mtime": 1783348761.415125,
+    "ast_hash": "f6c0475de6e94b58195ccf2e2bae9bd4",
+    "semantic_hash": "f6c0475de6e94b58195ccf2e2bae9bd4"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\controllers\\admin.videos.controller.js": {
+    "mtime": 1783338120.4338205,
+    "ast_hash": "0314db89b09d99cee01fdb27aab0bfc5",
+    "semantic_hash": "0314db89b09d99cee01fdb27aab0bfc5"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\controllers\\client.me.controller.js": {
+    "mtime": 1783338173.2621174,
+    "ast_hash": "2ceab5f10651ba5d095bf1114a8bfe51",
+    "semantic_hash": "2ceab5f10651ba5d095bf1114a8bfe51"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\controllers\\client.nutrition.controller.js": {
+    "mtime": 1783338185.0265892,
+    "ast_hash": "eafb3b72243d168277cee1b9549c0ff7",
+    "semantic_hash": "eafb3b72243d168277cee1b9549c0ff7"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\controllers\\client.videos.controller.js": {
+    "mtime": 1783338178.727977,
+    "ast_hash": "0a8ce4f11126f2ae24c52bef9ffd6e5d",
+    "semantic_hash": "0a8ce4f11126f2ae24c52bef9ffd6e5d"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\middleware\\auth.js": {
+    "mtime": 1783339891.0895205,
+    "ast_hash": "05eb23405cb87f89dab5e6db3d4e8907",
+    "semantic_hash": "05eb23405cb87f89dab5e6db3d4e8907"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\middleware\\errorHandler.js": {
+    "mtime": 1783338037.9056356,
+    "ast_hash": "e3df3526403e6b5da9386d931d4d7653",
+    "semantic_hash": "e3df3526403e6b5da9386d931d4d7653"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\middleware\\requireRole.js": {
+    "mtime": 1783338023.4826877,
+    "ast_hash": "17fcf34a4c89f8e7ad2cdbfcc65a3af4",
+    "semantic_hash": "17fcf34a4c89f8e7ad2cdbfcc65a3af4"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\middleware\\requireTierFeature.js": {
+    "mtime": 1783338031.1360703,
+    "ast_hash": "d324b05a67ab6595b2ae000996231024",
+    "semantic_hash": "d324b05a67ab6595b2ae000996231024"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\middleware\\validate.js": {
+    "mtime": 1783338044.4825861,
+    "ast_hash": "0a57e397ab1061b2745292fdae894e92",
+    "semantic_hash": "0a57e397ab1061b2745292fdae894e92"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\routes\\admin.routes.js": {
+    "mtime": 1783348369.6414857,
+    "ast_hash": "60ceb338c69ed94b6a61cbbdacb83962",
+    "semantic_hash": "60ceb338c69ed94b6a61cbbdacb83962"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\routes\\client.routes.js": {
+    "mtime": 1783338192.1739054,
+    "ast_hash": "7afe6c2addf955a14c2a952a2fb0926e",
+    "semantic_hash": "7afe6c2addf955a14c2a952a2fb0926e"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\routes\\index.js": {
+    "mtime": 1783338197.1804452,
+    "ast_hash": "31d2f2ce2490415985f12c0aae562b43",
+    "semantic_hash": "31d2f2ce2490415985f12c0aae562b43"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\routes\\webhooks.routes.js": {
+    "mtime": 1783338160.87071,
+    "ast_hash": "ce7820e61440cfd5a1a36426ea4655e9",
+    "semantic_hash": "ce7820e61440cfd5a1a36426ea4655e9"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\services\\nutrition.service.js": {
+    "mtime": 1783341898.9244487,
+    "ast_hash": "72114b9d847d931b76c2117cec81ba16",
+    "semantic_hash": "72114b9d847d931b76c2117cec81ba16"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\services\\video.service.js": {
+    "mtime": 1783338061.4123702,
+    "ast_hash": "b62aa5909a0e1b3b475ecb1645928a99",
+    "semantic_hash": "b62aa5909a0e1b3b475ecb1645928a99"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\utils\\apiError.js": {
+    "mtime": 1783338000.4107852,
+    "ast_hash": "c9a3ced1fa03b1cc00dd9ddeb3db603e",
+    "semantic_hash": "c9a3ced1fa03b1cc00dd9ddeb3db603e"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\backend\\src\\utils\\asyncHandler.js": {
+    "mtime": 1783338005.7181373,
+    "ast_hash": "655211751ab3430b311dbb6268b2be48",
+    "semantic_hash": "655211751ab3430b311dbb6268b2be48"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\eslint.config.mjs": {
+    "mtime": 1783342359.176657,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\next-env.d.ts": {
+    "mtime": 1783354066.9499283,
+    "ast_hash": "d0f8375ae1199dc7acd3977fc33b78b8",
+    "semantic_hash": "d0f8375ae1199dc7acd3977fc33b78b8"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\next.config.ts": {
+    "mtime": 1783342359.4076252,
+    "ast_hash": "9b77af189a21a7a64e4bd7a426f64176",
+    "semantic_hash": "9b77af189a21a7a64e4bd7a426f64176"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\package.json": {
+    "mtime": 1783348394.298286,
+    "ast_hash": "ae5ccd6042554bfd4210dc993502d9ab",
+    "semantic_hash": "ae5ccd6042554bfd4210dc993502d9ab"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\postcss.config.mjs": {
+    "mtime": 1783342359.2241528,
+    "ast_hash": "239f3ebf717465dc636818a1a619398d",
+    "semantic_hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\tsconfig.json": {
+    "mtime": 1783342359.709,
+    "ast_hash": "ee17fd1c97c735e9f3564e3f5251f125",
+    "semantic_hash": "ee17fd1c97c735e9f3564e3f5251f125"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\proxy.ts": {
+    "mtime": 1783348997.0643466,
+    "ast_hash": "c0359c39ed9cde9dcbf4765c0ab893ef",
+    "semantic_hash": "c0359c39ed9cde9dcbf4765c0ab893ef"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\layout.tsx": {
+    "mtime": 1783343742.2956564,
+    "ast_hash": "1d807c04699949f6b7985dc1232ccff1",
+    "semantic_hash": "1d807c04699949f6b7985dc1232ccff1"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\(auth)\\layout.tsx": {
+    "mtime": 1783345382.270985,
+    "ast_hash": "1c73ae676f902713389b794b6df6fba9",
+    "semantic_hash": "1c73ae676f902713389b794b6df6fba9"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\(auth)\\login\\page.tsx": {
+    "mtime": 1783353982.0376396,
+    "ast_hash": "0c9b94e80db9e85f9f145f2498b2407a",
+    "semantic_hash": "0c9b94e80db9e85f9f145f2498b2407a"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\(client)\\layout.tsx": {
+    "mtime": 1783353558.2634127,
+    "ast_hash": "38f3e0fc8302c20150cabef984316832",
+    "semantic_hash": "38f3e0fc8302c20150cabef984316832"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\(client)\\my-plan\\page.tsx": {
+    "mtime": 1783353920.3486989,
+    "ast_hash": "d0d91244e044835de92daf5cd52d985b",
+    "semantic_hash": "d0d91244e044835de92daf5cd52d985b"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\(client)\\videos\\page.tsx": {
+    "mtime": 1783353955.5646455,
+    "ast_hash": "a0c6ed022a3849bbd4b22cf8edcda8c2",
+    "semantic_hash": "a0c6ed022a3849bbd4b22cf8edcda8c2"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\(marketing)\\layout.tsx": {
+    "mtime": 1783342647.3593702,
+    "ast_hash": "a6a7a9e59fae071c30770a894d71986d",
+    "semantic_hash": "a6a7a9e59fae071c30770a894d71986d"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\(marketing)\\page.tsx": {
+    "mtime": 1783342653.4207356,
+    "ast_hash": "cc0919de654288d05bfeda158708c9d6",
+    "semantic_hash": "cc0919de654288d05bfeda158708c9d6"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\admin\\layout.tsx": {
+    "mtime": 1783353519.1843333,
+    "ast_hash": "9a26293d0c2eca09c9021f6c7585dbf0",
+    "semantic_hash": "9a26293d0c2eca09c9021f6c7585dbf0"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\admin\\foods\\page.tsx": {
+    "mtime": 1783353711.9988337,
+    "ast_hash": "88bc32decb3c91d646c4498ea9430738",
+    "semantic_hash": "88bc32decb3c91d646c4498ea9430738"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\admin\\nutrition-plans\\page.tsx": {
+    "mtime": 1783353746.2297003,
+    "ast_hash": "422db2902960fe74bc41f7142eec95bf",
+    "semantic_hash": "422db2902960fe74bc41f7142eec95bf"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\admin\\nutrition-plans\\new\\page.tsx": {
+    "mtime": 1783353835.080359,
+    "ast_hash": "6c80712461c80dd38c5f75fd1a0e918f",
+    "semantic_hash": "6c80712461c80dd38c5f75fd1a0e918f"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\admin\\nutrition-plans\\[id]\\page.tsx": {
+    "mtime": 1783353784.3317876,
+    "ast_hash": "f1b6d87b03de87db30206497d1400a3a",
+    "semantic_hash": "f1b6d87b03de87db30206497d1400a3a"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\admin\\tiers\\page.tsx": {
+    "mtime": 1783353628.0315373,
+    "ast_hash": "7313f16f396fd2657344614885f344cd",
+    "semantic_hash": "7313f16f396fd2657344614885f344cd"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\admin\\users\\page.tsx": {
+    "mtime": 1783353592.9319205,
+    "ast_hash": "b8b8bea075195c8830a6e3cf3fdd476d",
+    "semantic_hash": "b8b8bea075195c8830a6e3cf3fdd476d"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\app\\admin\\videos\\page.tsx": {
+    "mtime": 1783353669.4866407,
+    "ast_hash": "a8433be4d9f889d966c30517991abf2e",
+    "semantic_hash": "a8433be4d9f889d966c30517991abf2e"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\marketing\\About.tsx": {
+    "mtime": 1783345340.928729,
+    "ast_hash": "754f4ccaa161736360319ab36cdc9a26",
+    "semantic_hash": "754f4ccaa161736360319ab36cdc9a26"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\marketing\\Footer.tsx": {
+    "mtime": 1783342640.4376533,
+    "ast_hash": "edab459bf3078d381c433b63d6373a73",
+    "semantic_hash": "edab459bf3078d381c433b63d6373a73"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\marketing\\Header.tsx": {
+    "mtime": 1783345691.8119514,
+    "ast_hash": "fb0e81a1196380077ac9a8cf99017243",
+    "semantic_hash": "fb0e81a1196380077ac9a8cf99017243"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\marketing\\Hero.tsx": {
+    "mtime": 1783343804.5682197,
+    "ast_hash": "574f4360a0f8af42aa34039dcf405aa9",
+    "semantic_hash": "574f4360a0f8af42aa34039dcf405aa9"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\marketing\\Testimonials.tsx": {
+    "mtime": 1783345299.2670398,
+    "ast_hash": "6758dd115088e873474e2ea645a6d3ff",
+    "semantic_hash": "6758dd115088e873474e2ea645a6d3ff"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\marketing\\Tiers.tsx": {
+    "mtime": 1783345324.6695206,
+    "ast_hash": "e50614fe2298ac1674320ea9d35cc2c5",
+    "semantic_hash": "e50614fe2298ac1674320ea9d35cc2c5"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\Badge.tsx": {
+    "mtime": 1783353366.6170645,
+    "ast_hash": "c52965dfd06a9bea2ea54d40b50b8535",
+    "semantic_hash": "c52965dfd06a9bea2ea54d40b50b8535"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\Button.tsx": {
+    "mtime": 1783353455.427596,
+    "ast_hash": "fe65072b13207e732606da57b78a378f",
+    "semantic_hash": "fe65072b13207e732606da57b78a378f"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\Card.tsx": {
+    "mtime": 1783353353.6745262,
+    "ast_hash": "07585c38112cbb56aa82efa77bf18196",
+    "semantic_hash": "07585c38112cbb56aa82efa77bf18196"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\EmptyState.tsx": {
+    "mtime": 1783353387.1866148,
+    "ast_hash": "11062eccd1a269ee88916b1c92f6aa44",
+    "semantic_hash": "11062eccd1a269ee88916b1c92f6aa44"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\ErrorBanner.tsx": {
+    "mtime": 1783353397.9598868,
+    "ast_hash": "ef8a8e0475bc8572e54b7678b92f8922",
+    "semantic_hash": "ef8a8e0475bc8572e54b7678b92f8922"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\Input.tsx": {
+    "mtime": 1783353410.638168,
+    "ast_hash": "cec15742416cbe1ab5484ee8e50e0b8e",
+    "semantic_hash": "cec15742416cbe1ab5484ee8e50e0b8e"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\LogoutButton.tsx": {
+    "mtime": 1783348577.0406642,
+    "ast_hash": "cdf62c37b8ac0f54c7d76c6d02d8c469",
+    "semantic_hash": "cdf62c37b8ac0f54c7d76c6d02d8c469"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\Reveal.tsx": {
+    "mtime": 1783343776.0067668,
+    "ast_hash": "99b653dec92116ad8e16fe5e1df7e89a",
+    "semantic_hash": "99b653dec92116ad8e16fe5e1df7e89a"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\SectionHeading.tsx": {
+    "mtime": 1783345272.3206449,
+    "ast_hash": "63891e8f355927e7cf61911202363e02",
+    "semantic_hash": "63891e8f355927e7cf61911202363e02"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\Select.tsx": {
+    "mtime": 1783353422.844621,
+    "ast_hash": "20ca7f517c1a17a4c0ff902a548f4d37",
+    "semantic_hash": "20ca7f517c1a17a4c0ff902a548f4d37"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\components\\ui\\Spinner.tsx": {
+    "mtime": 1783353376.3524017,
+    "ast_hash": "dcb22109464fb0a887c6f604ad91b25a",
+    "semantic_hash": "dcb22109464fb0a887c6f604ad91b25a"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\lib\\api.ts": {
+    "mtime": 1783348507.562512,
+    "ast_hash": "6cea0ae43069911f6494c7c03e81e5a5",
+    "semantic_hash": "6cea0ae43069911f6494c7c03e81e5a5"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\lib\\apiError.ts": {
+    "mtime": 1783348491.37615,
+    "ast_hash": "186fc86c85d4d8505ea0226a91c32367",
+    "semantic_hash": "186fc86c85d4d8505ea0226a91c32367"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\lib\\useMe.ts": {
+    "mtime": 1783348567.1465645,
+    "ast_hash": "59e8f29ea52e95e3554e6dbc2137e1a9",
+    "semantic_hash": "59e8f29ea52e95e3554e6dbc2137e1a9"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\lib\\supabase\\client.ts": {
+    "mtime": 1783348426.9142923,
+    "ast_hash": "81bf8782007316094ff949efe507be5a",
+    "semantic_hash": "81bf8782007316094ff949efe507be5a"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\lib\\supabase\\middleware.ts": {
+    "mtime": 1783348448.642684,
+    "ast_hash": "2a0f54d58f375f26fee0ef5049cedb96",
+    "semantic_hash": "2a0f54d58f375f26fee0ef5049cedb96"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\src\\lib\\supabase\\server.ts": {
+    "mtime": 1783348437.0194972,
+    "ast_hash": "10d945d42e508060becd2fa130b5cb0e",
+    "semantic_hash": "10d945d42e508060becd2fa130b5cb0e"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\CLAUDE.md": {
+    "mtime": 1783356564.0726073,
+    "ast_hash": "9ab841d99fd39f4b9f9c1190d71953d6",
+    "semantic_hash": "9ab841d99fd39f4b9f9c1190d71953d6"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\PLAN_WEBSITE.md": {
+    "mtime": 1783337294.0134573,
+    "ast_hash": "dc2f874a453d18fc3d13e767c39c6044",
+    "semantic_hash": "dc2f874a453d18fc3d13e767c39c6044"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\AGENTS.md": {
+    "mtime": 1783342430.230832,
+    "ast_hash": "9e09241799026ac05be315a2f0b50055",
+    "semantic_hash": "9e09241799026ac05be315a2f0b50055"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\CLAUDE.md": {
+    "mtime": 1783342430.2319021,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": "5c27369b226fcf2be8a6cfe52224e767"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\README.md": {
+    "mtime": 1783342359.148833,
+    "ast_hash": "f15aaa42d5d299d091b1171097ea56ad",
+    "semantic_hash": "f15aaa42d5d299d091b1171097ea56ad"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\public\\file.svg": {
+    "mtime": 1783342359.2404034,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\public\\globe.svg": {
+    "mtime": 1783342359.265972,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\public\\next.svg": {
+    "mtime": 1783342359.339435,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\public\\vercel.svg": {
+    "mtime": 1783342359.3594224,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "D:\\ME\\Projects\\Omar Tarek GYM\\website\\frontend\\public\\window.svg": {
+    "mtime": 1783342359.3751156,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": "a2760511c65806022ad20adf74370ff3"
+  }
+}
