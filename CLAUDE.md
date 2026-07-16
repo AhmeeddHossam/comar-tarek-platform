@@ -179,7 +179,7 @@ website/
   cd backend && npm install
   node scripts/setupAvatarsBucket.js   # creates the avatars Storage bucket + RLS
   ```
-- **Editor conventions**: no `tailwind.config.ts` (Tailwind v4 is CSS-first, see §13); this repo is not yet a git repository (no `.git` at the `website/` root as of this writing).
+- **Editor conventions**: no `tailwind.config.ts` (Tailwind v4 is CSS-first, see §13). Repo is hosted privately on GitHub at `AhmeeddHossam/comar-tarek-platform`.
 
 ---
 
